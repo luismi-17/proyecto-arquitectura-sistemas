@@ -1,15 +1,13 @@
-# <Nombre del sistema>
+# <VotoU>
 Proyecto de la asignatura Arquitectura de Sistemas Computacio
 nales.
 ## Problema
-Dos o tres lineas sobre que problema resuelve el sistema y pa
-ra quien.
+VotoU es un sistema de votación electrónica universitaria diseñado para estudiantes y administradores de procesos electorales institucionales. Resuelve los cuellos de botella, la falta de trazabilidad y las fallas de disponibilidad en jornadas de votación de alta concurrencia mediante una arquitectura desacoplada con proxy inverso, API y base de datos relacional.
 ## Integrantes
-| Nombre | Usuario de GitHub | Rol en el equipo |
-|---|---|---|
-| | | |
-| | | |
-| | | |
+| Luis Miguel Cerón García | luismi-17 | Rol en el equipo |
+|Juan José Barragán Martínez |---|---|
+| Anderson Guapacho Gaitan | --- | --- |
+| Johan Eduardo Restrepo Pachon | --- | --- |
 ## Estado del proyecto
 | Hito | Estado | Tag |
 |---|---|---|
